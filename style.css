@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.list-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: #e7e7e7;
+  gap: 3px;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+.item-tab {
+  text-align: center;
+  border-radius: 4px;
+  padding: 6px;
+  cursor: pointer;
+}
+
+.item-tab.active {
+  background-color: #fff;
+}
+
+.tab-content {
+  display: none;
+  margin: 12px 0;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.tab-content h2 {
+  margin-bottom: 8px;
+}
+
+.tab-content p {
+  line-height: 1.5;
+  font-size: 1rem;
+  
+}
